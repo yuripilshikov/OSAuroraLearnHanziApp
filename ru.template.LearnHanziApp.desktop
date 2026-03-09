@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.LearnHanziApp
+Exec=/usr/bin/ru.template.LearnHanziApp
+Name=LearnHanzi
+Name[ru]=Изучение иероглифов
+
+[X-Application]
+Permissions=
+OrganizationName=ru.template
+ApplicationName=LearnHanziApp
+ExecDBus=/usr/bin/ru.template.LearnHanziApp
