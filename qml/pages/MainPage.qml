@@ -20,7 +20,7 @@ Page {
             }
             onClicked: {
                 pageStack.push(Qt.resolvedUrl(model.page + ".qml"))
-                applicationWindow.currentPageName = model.name
+                //applicationWindow.currentPageName = model.name
             }
         }
         model: ListModel {

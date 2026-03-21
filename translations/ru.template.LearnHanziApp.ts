@@ -10,11 +10,27 @@
     </message>
 </context>
 <context>
+    <name>HanziListPage</name>
+    <message>
+        <location filename="../qml/pages/HanziListPage.qml" line="7"/>
+        <source>Список иероглифов</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>MainPage</name>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="10"/>
         <source>LearnHanzi</source>
-        <translation>LearnHanzi</translation>
+        <translation type="unfinished">LearnHanzi</translation>
+    </message>
+</context>
+<context>
+    <name>ProverbListPage</name>
+    <message>
+        <location filename="../qml/pages/ProverbListPage.qml" line="7"/>
+        <source>Список пословиц и крылатых выражений</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 </TS>
