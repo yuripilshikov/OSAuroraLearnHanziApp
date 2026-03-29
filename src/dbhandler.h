@@ -18,6 +18,8 @@ public:
     QVariant readData();
 
     void populateHanziList(QList<Hanzi> const& hanziList);
+
+    QString componentsAsHtml(QString const& hanzi);
 };
 
 #endif // DBHANDLER_H

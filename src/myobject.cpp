@@ -55,7 +55,7 @@ void MyObject::populateDbFromXml(const QString &path)
     QList<Hanzi> hanziList = xmlh.readXML(path);
     qDebug() << "<<<<<<<<<< HANZI LIST: " << hanziList.count();
 
-    for(auto entry : hanziList)
+    for(auto const& entry : hanziList)
     {
         qDebug() << entry.translation() << " " << entry.strokeCount();
     }
@@ -68,4 +68,43 @@ void MyObject::populateDbFromXml(const QString &path)
 
 
 
+}
+
+QString getSubtree(QChar hanzi)
+{
+
+}
+
+
+QString MyObject::getHTMLTree(QString const& hanzi)
+{
+
+    // получить из базы данных компоненты для этого hanzi
+    qDebug() << "<<<<< Getting tree from DB...";
+    QString str = dbh.componentsAsHtml(hanzi);
+
+    QStringList ql = str.split(',');
+
+    QString html = QString("<ul><li>%1 (%2) -- %3</li>").arg(ql[0]).arg(ql[1]).arg(ql[2]);
+
+    // нас интересует ql[3] -- это список
+    QString hList = ql[3];
+    if(hList.length() > 0)
+    {
+        for(int i = 0; i < hList.length(); ++i)
+        {
+            QString s(hList[i]);
+            html+= getHTMLTree(s);
+        }
+    }
+
+    // рекурсивно запрашивать для каждого компонента под-дерево
+
+    // вернуть HTML
+
+    //QString str = "<ul><li>Русская кухня<ul><li>Уха бурлацкая</li><li>Бабушкина тюря</li><li>Растегай</li></ul></li><li>Молдавская кухня</li><li>Кавказская кухня</li><li>Прибалтийская кухня</li></ul>";
+
+    html += "</li></ul>";
+
+    return html;
 }

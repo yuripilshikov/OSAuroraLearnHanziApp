@@ -12,7 +12,7 @@
 <context>
     <name>HanziListPage</name>
     <message>
-        <location filename="../qml/pages/HanziListPage.qml" line="8"/>
+        <location filename="../qml/pages/HanziListPage.qml" line="14"/>
         <source>Список иероглифов</source>
         <translation type="unfinished"></translation>
     </message>
@@ -25,22 +25,22 @@
         <translation type="unfinished">LearnHanzi</translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="49"/>
+        <location filename="../qml/pages/MainPage.qml" line="48"/>
         <source>Init database</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="53"/>
+        <location filename="../qml/pages/MainPage.qml" line="52"/>
         <source>Read XML</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="59"/>
+        <location filename="../qml/pages/MainPage.qml" line="58"/>
         <source>Clear database</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../qml/pages/MainPage.qml" line="62"/>
+        <location filename="../qml/pages/MainPage.qml" line="61"/>
         <source>Service menu</source>
         <translation type="unfinished"></translation>
     </message>

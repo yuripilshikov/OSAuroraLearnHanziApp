@@ -25,7 +25,6 @@ Page {
                 text: model.name
             }
             onClicked: {
-                myObjectInCPP.test()
                 pageStack.push(Qt.resolvedUrl(model.page + ".qml"))
             }
         }

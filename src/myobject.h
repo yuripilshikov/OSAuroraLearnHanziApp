@@ -30,6 +30,8 @@ public:
     Q_INVOKABLE void populateDB();
     Q_INVOKABLE void populateDbFromXml(QString const& path);
 
+    Q_INVOKABLE QString getHTMLTree(QString const& hanzi);
+
 signals:
 
 

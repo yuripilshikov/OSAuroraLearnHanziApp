@@ -125,3 +125,42 @@ void DBHandler::populateHanziList(const QList<Hanzi> &hanziList)
     }
     qDebug() << "<<<<<<<<<<<<<<<<<<<<<<< data inserted";
 }
+
+QString DBHandler::componentsAsHtml(const QString &hanzi)
+{
+
+    int hanziId = hanzi[0].unicode();
+    qDebug() << "<<<<<<<<<<<<<<<<<< HANZI IS " << hanziId;
+
+    QSqlDatabase db = QSqlDatabase::database();
+    if(!db.isValid())
+    {
+        qDebug() << ">>> Connection is not valid: " << db.lastError();
+        return "";
+    }
+    if(!db.open())
+    {
+        qDebug() << ">>> Cannot open database: " << db.lastError();
+        return "";
+    }
+
+    QSqlQuery query(db);
+    QString text = QString("SELECT hanzi, pinying, translation, partlist FROM hanzi WHERE id = %1").arg(hanziId);
+    qDebug() << "<<<<<<<<<<<<<<<<<<< QUERY: " << text;
+    query.exec(text);
+
+    QString result;
+    qDebug() << ">>>>>>>>>>> Query executed";
+    while(query.next())
+    {
+        qDebug() << "abc";
+        QString hanzi = query.value("hanzi").toString();
+        QString pinying = query.value("pinying").toString();
+        QString translation = query.value("translation").toString();
+        QString partlist = query.value("partlist").toString();
+        result = QString("%1,%2,%3,%4").arg(hanzi).arg(pinying).arg(translation).arg(partlist);
+        qDebug() << "<<<<<<<<<<<<<<<<<< RESULT " << result;
+    }
+    qDebug() << "...";
+    return result;
+}
