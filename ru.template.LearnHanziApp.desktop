@@ -7,7 +7,7 @@ Name=LearnHanzi
 Name[ru]=Изучение иероглифов
 
 [X-Application]
-Permissions=
+Permissions=UserDirs;MediaIndexing
 OrganizationName=ru.template
 ApplicationName=LearnHanziApp
 ExecDBus=/usr/bin/ru.template.LearnHanziApp

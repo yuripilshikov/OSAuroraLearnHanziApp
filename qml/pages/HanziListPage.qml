@@ -1,5 +1,6 @@
 import QtQuick 2.0
 import Sailfish.Silica 1.0
+import ru.auroraos.HanziListModel 1.0
 
 Page {
     SilicaListView {
@@ -13,23 +14,17 @@ Page {
                 anchors.verticalCenter: parent.verticalCenter
                 x: Theme.horizontalPageMargin
                 color: highlighted ? Theme.highlightColor : Theme.primaryColor
-                text: model.hanzi + "(" + model.pinying + ") " + model.meaning
+                text: model.hanzi + "(" + model.pinying + ") " + model.translation
             }
             onClicked: {
-                pageStack.push(Qt.resolvedUrl("HanziPage.qml"), {"hanzi" : model.hanzi})
+                //pageStack.push(Qt.resolvedUrl("HanziPage.qml"), {"hanzi" : model.hanzi})
             }
         }
-        model: ListModel {
-            ListElement {
-                hanzi: "貓"
-                pinying: "māo"
-                meaning: "кот"
-            }
-            ListElement {
-                hanzi: "红"
-                pinying: "hóng"
-                meaning: "красный"
-            }
-        }
+        model: hanziListModel
     }
+
+    MyHanziListModel {
+        id: hanziListModel
+    }
+
 }
