@@ -4,7 +4,7 @@ import Sailfish.Silica 1.0
 Page {
     SilicaListView {
         header: PageHeader {
-            title: qsTr("Список пословиц и крылатых выражений")
+            title: qsTr("Proverbs list")
         }
         anchors.fill: parent
 
@@ -16,7 +16,7 @@ Page {
                 text: model.hanzi
             }
             onClicked: {
-                pageStack.push(Qt.resolvedUrl("ProverbPage.qml"), {"hanzi" : model.hanzi})
+                pageStack.push(Qt.resolvedUrl("ProverbPage.qml"), {"hanzi" : model.hanzi, "pinying": model.pinying, "translation": model.translation})
             }
         }
         model: ListModel {

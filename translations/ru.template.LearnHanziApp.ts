@@ -13,7 +13,15 @@
     <name>HanziListPage</name>
     <message>
         <location filename="../qml/pages/HanziListPage.qml" line="14"/>
-        <source>Список иероглифов</source>
+        <source>Hanzi list</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>HanziPage</name>
+    <message>
+        <location filename="../qml/pages/HanziPage.qml" line="26"/>
+        <source>Hanzi</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -23,6 +31,21 @@
         <location filename="../qml/pages/MainPage.qml" line="16"/>
         <source>LearnHanzi</source>
         <translation type="unfinished">LearnHanzi</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/MainPage.qml" line="33"/>
+        <source>Proverbs list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/MainPage.qml" line="37"/>
+        <source>Word list</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/MainPage.qml" line="41"/>
+        <source>Hanzi list</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../qml/pages/MainPage.qml" line="48"/>
@@ -49,7 +72,15 @@
     <name>ProverbListPage</name>
     <message>
         <location filename="../qml/pages/ProverbListPage.qml" line="7"/>
-        <source>Список пословиц и крылатых выражений</source>
+        <source>Proverbs list</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
+    <name>ProverbPage</name>
+    <message>
+        <location filename="../qml/pages/ProverbPage.qml" line="20"/>
+        <source>Proverb</source>
         <translation type="unfinished"></translation>
     </message>
 </context>

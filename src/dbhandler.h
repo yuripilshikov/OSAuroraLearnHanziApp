@@ -20,6 +20,7 @@ public:
     void populateHanziList(QList<Hanzi> const& hanziList);
 
     QString componentsAsHtml(QString const& hanzi);
+    QString getSvg(QString const& hanzi);
 };
 
 #endif // DBHANDLER_H

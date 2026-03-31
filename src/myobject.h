@@ -32,6 +32,7 @@ public:
 
     Q_INVOKABLE QString getHTMLTree(QString const& hanzi);
 
+    Q_INVOKABLE QString getSVG(QString const& hanzi);
 signals:
 
 

@@ -30,15 +30,15 @@ Page {
         }
         model: ListModel {
             ListElement {
-                name: "Список пословиц"
+                name: qsTr("Proverbs list")
                 page: "ProverbListPage"
             }
             ListElement {
-                name: "Список слов"
+                name: qsTr("Word list")
                 page: "ProverbListPage"
             }
             ListElement {
-                name: "Список иероглифов"
+                name: qsTr("Hanzi list")
                 page: "HanziListPage"
             }
         }

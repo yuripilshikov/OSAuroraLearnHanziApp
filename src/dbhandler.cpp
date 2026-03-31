@@ -164,3 +164,33 @@ QString DBHandler::componentsAsHtml(const QString &hanzi)
     qDebug() << "...";
     return result;
 }
+
+QString DBHandler::getSvg(const QString &hanzi)
+{
+    int hanziId = hanzi[0].unicode();
+    qDebug() << "<<<<<<<<<<<<<<<<<< HANZI IS " << hanziId;
+
+    QSqlDatabase db = QSqlDatabase::database();
+    if(!db.isValid())
+    {
+        qDebug() << ">>> Connection is not valid: " << db.lastError();
+        return "";
+    }
+    if(!db.open())
+    {
+        qDebug() << ">>> Cannot open database: " << db.lastError();
+        return "";
+    }
+
+    QSqlQuery query(db);
+    QString text = QString("SELECT svg FROM hanzi WHERE id = %1").arg(hanziId);
+    qDebug() << "<<<<<<<<<<<<<<<<<<< QUERY: " << text;
+    query.exec(text);
+
+    QString result;
+    while(query.next())
+    {
+        result = query.value("svg").toString();
+    }
+    return result;
+}

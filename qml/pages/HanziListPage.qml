@@ -11,7 +11,7 @@ Page {
 
     SilicaListView {
         header: PageHeader {
-            title: qsTr("Список иероглифов")
+            title: qsTr("Hanzi list")
         }
         anchors.fill: parent
 
@@ -23,7 +23,7 @@ Page {
                 text: model.hanzi + "(" + model.pinying + ") " + model.translation
             }
             onClicked: {
-                pageStack.push(Qt.resolvedUrl("HanziPage.qml"), {"hanzi" : model.hanzi})
+                pageStack.push(Qt.resolvedUrl("HanziPage.qml"), {"hanzi" : model.hanzi, "strokes": model.strokecount})
                 //myObjectInCPP.test()
             }
         }
